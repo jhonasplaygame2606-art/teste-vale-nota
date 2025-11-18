@@ -1,0 +1,27 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    background: #111;
+    font-family: Arial, sans-serif;
+    color: white;
+    text-align: center;
+}
+
+#ui {
+    position: absolute;
+    z-index: 10;
+    width: 100%;
+    padding-top: 10px;
+}
+
+#gameCanvas {
+    width: 100vw;
+    height: 100vh;
+    display: block;
+    background: #222;
+}
+
+.info {
+    opacity: 0.7;
+    font-size: 20px;
+}
